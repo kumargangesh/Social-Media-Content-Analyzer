@@ -1,0 +1,12 @@
+Flask
+gunicorn
+pandas
+numpy
+scikit-learn
+flask-cors
+textblob
+langdetect
+pytesseract
+Pillow
+fitz
+nltk
